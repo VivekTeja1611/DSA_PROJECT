@@ -1,0 +1,70 @@
+{
+    "meta": {
+        "id": "phase3_queries"
+    },
+    "results": [
+        {
+            "assignments": [
+                {
+                    "driver_id": 0,
+                    "order_ids": [
+                        0,
+                        1
+                    ],
+                    "route": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        0
+                    ]
+                }
+            ],
+            "id": 1,
+            "metrics": {
+                "max_delivery_time_s": 32.5,
+                "total_delivery_time_s": 32.5,
+                "total_distance_m": 650.0
+            },
+            "processing_time": 2
+        },
+        {
+            "assignments": [
+                {
+                    "driver_id": 0,
+                    "order_ids": [
+                        0,
+                        2
+                    ],
+                    "route": [
+                        0,
+                        1,
+                        3,
+                        5,
+                        0
+                    ]
+                },
+                {
+                    "driver_id": 1,
+                    "order_ids": [
+                        1
+                    ],
+                    "route": [
+                        0,
+                        2,
+                        4,
+                        0
+                    ]
+                }
+            ],
+            "id": 2,
+            "metrics": {
+                "max_delivery_time_s": 40.0,
+                "total_delivery_time_s": 70.0,
+                "total_distance_m": 1400.0
+            },
+            "processing_time": 0
+        }
+    ]
+}

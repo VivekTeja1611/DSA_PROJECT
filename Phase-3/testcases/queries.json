@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "id": "phase3_queries"
+  },
+  "events": [
+    {
+      "id": 1,
+      "type": "delivery_scheduling",
+      "orders": [
+        {
+          "order_id": 1,
+          "pickup": 1,
+          "dropoff": 3
+        },
+        {
+          "order_id": 2,
+          "pickup": 2,
+          "dropoff": 4
+        }
+      ],
+      "fleet": {
+        "num_delievery_guys": 1,
+        "depot_node": 0
+      }
+    },
+    {
+      "id": 2,
+      "type": "delivery_scheduling",
+      "orders": [
+        {
+          "order_id": 1,
+          "pickup": 1,
+          "dropoff": 5
+        },
+        {
+          "order_id": 2,
+          "pickup": 2,
+          "dropoff": 4
+        },
+        {
+          "order_id": 3,
+          "pickup": 3,
+          "dropoff": 5
+        }
+      ],
+      "fleet": {
+        "num_delievery_guys": 2,
+        "depot_node": 0
+      }
+    }
+  ]
+}

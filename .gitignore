@@ -1,0 +1,9 @@
+Phase-1/testcases/queries/queries_1.json
+Phase-1/testcases/generated_output/output_1.json
+Phase-1/testcases/expected_output/output_1.json
+Phase-1/testcases/graphs/graph_1.json
+Phase-2/cache
+Phase-1/cache
+Phase-2/testcases/graph_1.json 
+Phase-2/testcases/queries_1.json
+Phase-2/testcases/output_1.json

@@ -1,0 +1,128 @@
+{
+  "meta": {
+    "id": "phase3_test_case",
+    "nodes": 6,
+    "description": "Simple test graph for Phase 3 delivery scheduling"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "lat": 19.0760,
+      "lon": 72.8777,
+      "pois": []
+    },
+    {
+      "id": 1,
+      "lat": 19.0761,
+      "lon": 72.8778,
+      "pois": []
+    },
+    {
+      "id": 2,
+      "lat": 19.0762,
+      "lon": 72.8779,
+      "pois": []
+    },
+    {
+      "id": 3,
+      "lat": 19.0763,
+      "lon": 72.8780,
+      "pois": []
+    },
+    {
+      "id": 4,
+      "lat": 19.0764,
+      "lon": 72.8781,
+      "pois": []
+    },
+    {
+      "id": 5,
+      "lat": 19.0765,
+      "lon": 72.8782,
+      "pois": []
+    }
+  ],
+  "edges": [
+    {
+      "id": 1001,
+      "u": 0,
+      "v": 1,
+      "length": 100.0,
+      "average_time": 5.0,
+      "oneway": false,
+      "road_type": "primary"
+    },
+    {
+      "id": 1002,
+      "u": 1,
+      "v": 2,
+      "length": 100.0,
+      "average_time": 5.0,
+      "oneway": false,
+      "road_type": "primary"
+    },
+    {
+      "id": 1003,
+      "u": 2,
+      "v": 3,
+      "length": 100.0,
+      "average_time": 5.0,
+      "oneway": false,
+      "road_type": "primary"
+    },
+    {
+      "id": 1004,
+      "u": 3,
+      "v": 4,
+      "length": 100.0,
+      "average_time": 5.0,
+      "oneway": false,
+      "road_type": "primary"
+    },
+    {
+      "id": 1005,
+      "u": 4,
+      "v": 5,
+      "length": 100.0,
+      "average_time": 5.0,
+      "oneway": false,
+      "road_type": "primary"
+    },
+    {
+      "id": 1006,
+      "u": 0,
+      "v": 2,
+      "length": 150.0,
+      "average_time": 7.5,
+      "oneway": false,
+      "road_type": "secondary"
+    },
+    {
+      "id": 1007,
+      "u": 0,
+      "v": 3,
+      "length": 200.0,
+      "average_time": 10.0,
+      "oneway": false,
+      "road_type": "secondary"
+    },
+    {
+      "id": 1008,
+      "u": 0,
+      "v": 4,
+      "length": 250.0,
+      "average_time": 12.5,
+      "oneway": false,
+      "road_type": "secondary"
+    },
+    {
+      "id": 1009,
+      "u": 0,
+      "v": 5,
+      "length": 300.0,
+      "average_time": 15.0,
+      "oneway": false,
+      "road_type": "secondary"
+    }
+  ]
+}
